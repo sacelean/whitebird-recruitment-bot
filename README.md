@@ -20,7 +20,15 @@ Bot independiente para recibir solicitudes de nuevos reclutas y gestionar el pas
 
 El panel se publica o actualiza con `/apply-panel`. Solo el último panel registrado acepta nuevos formularios. Una persona con una solicitud abierta no puede crear otra hasta que su canal anterior se cierre. Al aceptar o rechazar, la transcripción se guarda en `ENTRY_CHANNEL_ID` y el canal temporal del apply se elimina; al aceptar, el canal privado de raider se conserva.
 
-La ficha del apply consulta el perfil público de Raider.IO para añadir nivel de objeto, progreso de raid, kills por dificultad, puntuación y mejor M+, y puntos de logro. La consulta usa región EU y no requiere credenciales. Si Raider.IO no encuentra el personaje, limita la petición o no responde, el apply se crea igualmente y las estadísticas aparecen como no disponibles. El botón **Corregir main/reino** vuelve a consultar y actualizar estas estadísticas. El embed mantiene el enlace al perfil de Raider.IO como atribución.
+### Estadísticas del personaje
+
+La ficha consulta el perfil público EU de Raider.IO sin credenciales. El nivel de objeto abre la Armería de Blizzard en español. También muestra progreso de banda, jefes por dificultad, puntuación y mejor M+, puntos de logro y un enlace al perfil de Raider.IO.
+
+**Recent Raid Progression** y **Boss Kills** usan las mismas bandas. Para cada expansión del perfil, el bot consulta `/api/v1/raiding/static-data?expansion_id=…` de Raider.IO y guarda el calendario en memoria una hora. En cada actualización cruza los identificadores de `raid_progression` con las bandas cuya apertura europea ya ha llegado y cuyo cierre sigue pendiente (`starts.eu <= ahora < ends.eu`). La banda con más jefes aparece primero. Cada jefe cuenta una vez por dificultad, aunque se haya derrotado varias veces.
+
+El apply se crea aunque falle Raider.IO. Si el perfil está disponible pero falla el calendario, se mantienen el equipo, M+ y los logros. **Sin progreso** indica cero jefes en una banda activa. Si faltan recuentos de una banda activa, el total figura como **No disponible**.
+
+Para refrescar un apply abierto, pulsa **Corregir main/reino** o usa `/apply-corregir` y envía el formulario sin cambiar los datos. El bot actualiza la ficha existente.
 
 ## Configuración
 

@@ -1,5 +1,11 @@
 # Release notes — Whitebird Recruitment Bot
 
+## Pendiente de publicación · 2026-12-25
+
+- El nivel de objeto enlaza a la Armería europea de Blizzard en español.
+- El progreso y los totales por dificultad siguen el calendario europeo de Raider.IO. Las bandas futuras ya no desplazan a las activas.
+- Para actualizar una solicitud abierta, envía **Corregir main/reino** con los mismos datos.
+
 ## 2026-11-15 · Rol Recluta al aceptar
 
 - Aceptar un apply asigna inmediatamente el rol Recluta. Si el rol no existe, está duplicado o no es gestionable, se informa del problema; si falla la asignación, el apply permanece abierto para reintentar.
