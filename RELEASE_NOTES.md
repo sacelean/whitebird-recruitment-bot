@@ -1,5 +1,9 @@
 # Release notes — Whitebird Recruitment Bot
 
+## Pendiente de publicación · 2026-12-31
+
+- La bienvenida del nuevo canal Raider enlaza a la lista de addons obligatorios que deben estar instalados antes de la primera raid y pide al recluta que susurre en WoW a un oficial para que lo invite a Whitebird.
+
 ## Pendiente de publicación · 2026-12-25
 
 - El nivel de objeto enlaza a la Armería europea de Blizzard en español.

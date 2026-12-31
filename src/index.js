@@ -609,6 +609,11 @@ async function acceptApplication(interaction) {
 
 Ponte en este servidor de Discord un alias con el nombre de tu main para que nos sea fácil identificarte.
 
+Para entrar en Whitebird, susurra (whisper) a un oficial dentro de World of Warcraft para que te invite a la hermandad.
+
+Revisa la lista de addons obligatorios y asegúrate de tenerlos instalados y preparados antes de tu primera raid:
+https://discord.com/channels/1463652921898963146/1463652923253719243/1477973054700392479
+
 Si tienes profesiones subidas a nivel máximo, reacciona a este mensaje para que la gente te pueda pedir y pagar por crafteos:
 https://discord.com/channels/1463652921898963146/1463652923253719247`;
     await raiderChannel.send({
